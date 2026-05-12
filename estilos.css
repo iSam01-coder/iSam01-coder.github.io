@@ -1,0 +1,58 @@
+body{
+
+    background-color: silver
+}
+
+p{
+
+
+    font-size: 25px;
+}
+
+a, h3{
+
+    font-size: 20px;
+}
+
+
+h1, h2{
+
+    text-align: center;
+    font-size: 50px;
+
+}
+
+a, img{
+
+    display: block;
+}
+
+a{
+
+    margin: 50px 10px;
+}
+
+.galeria {
+  display: flex;            
+  justify-content: center;  
+  gap: 15px;                
+}
+
+.galeria img {
+  width: 250px;             
+  height: auto;
+}
+
+.albumes{
+      display: flex;            
+  justify-content: center;  
+  gap: 15px;                
+}
+
+.albumes img {
+  width: 250px;             
+  height: auto;
+
+
+
+}
